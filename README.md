@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hello, I'm Gabriel
 
-<!--
-**gabrielexpindola/gabrielexpindola** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I have an academic background in English and Translation, have studied Occupational Safety, and am self-taught in personal interests, such as Arts and Philosophy.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have an inquisitive mindset and an analytical, detail-oriented approach to identifying problems and developing solutions. I value diligence, accountability, and efficiency, combining a strong sense of responsibility with a goal-oriented mindset. What I know, I apply efficiently. 
+
+What I know, I apply efficiently for the best results. What I don't know, I learn quickly through practice and continuous improvement. I believe that every problem has a potential solution when approached with the right resources and determination.
+
+I am currently pursuing studies in Information Technology, specializing in Systems Analysis and Development.
+
+Feel free to follow my profile and keep up with my projects, activities, and ongoing learning journey.
